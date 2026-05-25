@@ -1,1 +1,5 @@
-print("1,2,3")
+print("Student management system")
+name = input("Enter your name: ")
+age = input("Enter your age: ")
+print("Name:", name)
+print("Age:", age)
